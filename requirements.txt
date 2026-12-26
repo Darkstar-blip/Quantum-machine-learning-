@@ -1,0 +1,8 @@
+qiskit
+qiskit-machine-learning
+pennylane
+scikit-learn
+numpy
+matplotlib
+seaborn
+jupyterlab
